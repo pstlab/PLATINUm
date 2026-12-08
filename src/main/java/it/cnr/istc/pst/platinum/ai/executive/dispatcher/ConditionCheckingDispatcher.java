@@ -46,8 +46,10 @@ public class ConditionCheckingDispatcher extends Dispatcher<Executive> {
 					
 					try {
 						
-						// schedule token start time
-						this.executive.scheduleTokenStart(node, tau);
+						// check start time consistency
+						long start = Math.min(tau, node.getStart()[1]);
+						// schedule token start time and set propagation flag
+						this.executive.scheduleTokenStart(node, start);
 						// start node execution
 						info("{Dispatcher} {tick: " + tick + "} {tau: " + tau + "} -> Start executing node at time: " + tau + "\n"
 								+ "\t- node: " + node.getGroundSignature() + " (" + node + ")\n");

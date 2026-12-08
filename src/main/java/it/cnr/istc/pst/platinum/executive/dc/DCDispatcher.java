@@ -2,11 +2,6 @@ package it.cnr.istc.pst.platinum.executive.dc;
 
 import java.util.List;
 
-import it.cnr.istc.pst.platinum.control.lang.ex.PlatformException;
-import it.cnr.istc.pst.platinum.executive.dc.strategy.State;
-import it.cnr.istc.pst.platinum.executive.dc.strategy.result.Action;
-import it.cnr.istc.pst.platinum.executive.dc.strategy.result.Transition;
-import it.cnr.istc.pst.platinum.executive.dc.strategy.result.Wait;
 import it.cnr.istc.pst.platinum.ai.executive.dispatcher.Dispatcher;
 import it.cnr.istc.pst.platinum.ai.executive.lang.ex.ExecutionException;
 import it.cnr.istc.pst.platinum.ai.executive.lang.ex.NodeObservationException;
@@ -15,6 +10,11 @@ import it.cnr.istc.pst.platinum.ai.executive.lang.failure.NodeStartOverflow;
 import it.cnr.istc.pst.platinum.ai.executive.pdb.ExecutionNode;
 import it.cnr.istc.pst.platinum.ai.executive.pdb.ExecutionNodeStatus;
 import it.cnr.istc.pst.platinum.ai.framework.time.ex.TemporalConstraintPropagationException;
+import it.cnr.istc.pst.platinum.control.lang.ex.PlatformException;
+import it.cnr.istc.pst.platinum.executive.dc.strategy.State;
+import it.cnr.istc.pst.platinum.executive.dc.strategy.result.Action;
+import it.cnr.istc.pst.platinum.executive.dc.strategy.result.Transition;
+import it.cnr.istc.pst.platinum.executive.dc.strategy.result.Wait;
 
 /**
  * 

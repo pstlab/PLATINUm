@@ -62,6 +62,8 @@ public class DCMonitor extends Monitor<DCExecutive>
 					long duration = Math.max(1, tau - node.getStart()[0]);
 					try {
 						
+						// set duration within bounds
+						duration = Math.min(tau - node.getStart()[0], node.getDuration()[1]);
 						// schedule token duration
 						this.executive.scheduleTokenDuration(node, duration);
 						// update node state

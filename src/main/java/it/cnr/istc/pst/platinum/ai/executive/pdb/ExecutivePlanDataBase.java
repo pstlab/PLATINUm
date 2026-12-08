@@ -996,6 +996,7 @@ public class ExecutivePlanDataBase extends FrameworkObject
 				createTemporalConstraint(TemporalConstraintType.FIX_INTERVAL_DURATION);
 		fix.setReference(node.getInterval());
 		fix.setDuration(duration);
+		
 		// propagate constraint
 		this.facade.propagate(fix);
 		try {
@@ -1025,6 +1026,7 @@ public class ExecutivePlanDataBase extends FrameworkObject
 		// set time point
 		fix.setReference(node.getInterval().getStartTime());
 		fix.setTime(time);
+
 		// propagate constraint
 		this.facade.propagate(fix);
 		try {
@@ -1038,6 +1040,7 @@ public class ExecutivePlanDataBase extends FrameworkObject
 			throw new TemporalConstraintPropagationException("Error while propagating start constraint for node\n- "
 					+ "time= " + time+ "\n- node= " + node + "\n");
 		}
+
 	}
 
 	/**
