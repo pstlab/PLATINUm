@@ -58,7 +58,7 @@ public class ConditionCheckingMonitor extends Monitor<Executive> {
 					try {
 						
 						// set duration within bounds
-						duration = Math.min(tau = node.getStart()[0], node.getDuration()[1]);
+						duration = Math.min(tau - node.getStart()[0], node.getDuration()[1]);
 						// schedule token duration and update node status
 						this.executive.scheduleTokenDuration(node, duration);
 						info("{Monitor} {tick: " + tick + "} {tau: " +  tau + "} -> Observed token execution with duration " + duration + " \n"
@@ -106,7 +106,6 @@ public class ConditionCheckingMonitor extends Monitor<Executive> {
 				break;
 				
 				// failure feedback and interrupts
-				
 				case TOKEN_EXECUTION_FAILURE : {
 					
 					// update node status
@@ -166,7 +165,7 @@ public class ConditionCheckingMonitor extends Monitor<Executive> {
 						try {
 						
 							// set duration within bounds
-							duration = Math.min(tau = node.getStart()[0], node.getDuration()[1]);
+							duration = Math.min(tau - node.getStart()[0], node.getDuration()[1]);
 							// schedule token duration 
 							this.executive.scheduleTokenDuration(node, duration);					
 							// token scheduled
